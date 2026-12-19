@@ -2,6 +2,20 @@
 
 A production-ready, map-first geographical information system and verified missing-children alert platform covering all **8 divisions, 64 districts, 495+ upazilas & metropolitan thanas, 4,540+ unions, and thousands of villages, landmarks, post offices, and major roads** across Bangladesh.
 
+![Bangladesh Interactive Map — Public View](docs/screenshots/public-map-osm.png)
+
+---
+
+## Screenshots
+
+| Satellite & Administrative Boundaries | Street-Level Case Details |
+| :---: | :---: |
+| ![Satellite & Boundaries](docs/screenshots/bangladesh-satellite-boundaries.jpg) | ![Case Details](docs/screenshots/dhaka-case-details.jpg) |
+
+| Map-Based Missing Child Reporting |
+| :---: |
+| ![Report Missing Child Modal](docs/screenshots/report-missing-child-modal.jpg) |
+
 ---
 
 ## One-Command Installation & Run
