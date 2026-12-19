@@ -34,4 +34,4 @@ Thank you for helping improve this civic platform. Because this project supports
 If you discover a security or privacy vulnerability (for example, unauthorized access to unapproved reports, media leaks, or PII exposure), **do not** open a public GitHub issue. Contact the repository maintainer privately first.
 
 ## License
-By contributing, you agree that your contributions will be licensed under the **GNU General Public License v3.0 (GPL-3.0)**.
+By contributing, you agree that your contributions will be licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**.
