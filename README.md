@@ -12,9 +12,9 @@ A production-ready, map-first geographical information system and verified missi
 | :---: | :---: |
 | ![Satellite & Boundaries](docs/screenshots/bangladesh-satellite-boundaries.jpg) | ![Case Details](docs/screenshots/dhaka-case-details.jpg) |
 
-| Map-Based Missing Child Reporting |
-| :---: |
-| ![Report Missing Child Modal](docs/screenshots/report-missing-child-modal.jpg) |
+| Map-Based Missing Child Reporting | Mobile Responsive Interface |
+| :---: | :---: |
+| ![Report Missing Child Modal](docs/screenshots/report-missing-child-modal.jpg) | <img src="docs/screenshots/mobile-map-view.jpg" alt="Mobile Responsive Map View" width="280" /> |
 
 ---
 
