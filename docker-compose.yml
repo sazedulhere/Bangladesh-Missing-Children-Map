@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: bd_missing_map_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${PG_PASSWORD:-postgres}
+      POSTGRES_DB: bd_missing_map
+    ports:
+      - "${PG_PORT:-5432}:5432"
+    volumes:
+      - bd_map_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d bd_missing_map"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+volumes:
+  bd_map_pgdata:
