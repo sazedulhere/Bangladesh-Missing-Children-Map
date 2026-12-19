@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+:root {
+  --bg-canvas: #f8fafc;
+  --surface-elevated: rgba(255, 255, 255, 0.94);
+  --surface-solid: #ffffff;
+  --ink-primary: #0f172a;
+  --ink-secondary: #475569;
+  --accent-teal: #0f766e;
+  --accent-teal-hover: #115e59;
+  --signal-missing: #dc2626;
+  --signal-pending: #d97706;
+  --signal-found: #059669;
+  --border-subtle: rgba(15, 23, 42, 0.1);
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-sans), var(--font-bengali), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono-code {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+.glass-panel {
+  background: var(--surface-elevated);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 12px 32px -8px rgba(15, 23, 42, 0.14);
+}
+
+.maplibregl-ctrl-group {
+  border-radius: 12px !important;
+  overflow: hidden;
+  border: 1px solid rgba(15, 23, 42, 0.1) !important;
+  box-shadow: 0 8px 20px -4px rgba(15, 23, 42, 0.12) !important;
+}
+
+/* Subtle custom scrollbars for drawers */
+.thin-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.thin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.3);
+  border-radius: 9999px;
+}
